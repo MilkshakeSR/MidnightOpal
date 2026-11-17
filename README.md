@@ -1,76 +1,81 @@
 <p align="center">
-  <img src="screenshots/icon.png" width="128" alt="Opal Outback icon"><br>
-  <img src="screenshots/logo.png" width="640" alt="Opal Outback">
+  <img src="screenshots/logo.png" alt="Midnight Opal" width="520">
 </p>
 
-<p align="center"><b>Golden-hour spins in the red centre.</b><br>
-An original outback pokie with glowing opals, a kangaroo stampede and moonlit free games.</p>
+<p align="center"><b>The outback at midnight: an original pokie of glowing opals, moonlit free games and a kangaroo stampede, for your Mac or PC. Play money only.</b></p>
 
-<p align="center">
-  <a href="https://github.com/MilkshakeSR/OpalOutback/releases/latest/download/OpalOutback.dmg"><img src="https://img.shields.io/badge/Download%20for%20Mac-OpalOutback.dmg-f5a623?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac"></a>
-  &nbsp;
-  <a href="https://github.com/MilkshakeSR/OpalOutback/releases/latest/download/OpalOutback-Windows.zip"><img src="https://img.shields.io/badge/Download%20for%20Windows-OpalOutback--Windows.zip-c0392b?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
-</p>
+<p align="center"><i>Formerly Opal Outback.</i></p>
 
-> **Play money only.** Credits have no cash value and can't be bought or withdrawn. There are no purchases, no ads and no links to gambling sites.
+## ⬇️ Download
+
+[![Download for Mac](https://img.shields.io/badge/Download-Mac%20(MidnightOpal.dmg)-c9952f?style=for-the-badge&logo=apple)](https://github.com/MilkshakeSR/MidnightOpal/releases/latest/download/MidnightOpal.dmg)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20(MidnightOpal--Windows.zip)-0b1a3a?style=for-the-badge&logo=windows)](https://github.com/MilkshakeSR/MidnightOpal/releases/latest/download/MidnightOpal-Windows.zip)
+
+Or see every version on the [Releases page](https://github.com/MilkshakeSR/MidnightOpal/releases).
+
+> **Play money only.** Chips and credits have no cash value and can't be bought or withdrawn. No ads, no purchases, no gambling sites.
 
 ## Screenshots
 
-| Main game | Big Win |
-|---|---|
-| ![Main game](screenshots/main.png) | ![Big Win](screenshots/big-win.png) |
-| **Moonlight Free Games** | **Opal Lock** |
-| ![Free Games](screenshots/free-games.png) | ![Opal Lock](screenshots/opal-lock.png) |
+![The base game under the midnight sky](screenshots/main.png)
+![A Big Win](screenshots/big-win.png)
+![Moonlight Free Games under the aurora australis](screenshots/free-games.png)
+![Opal Lock: glowing opals locked in the cave](screenshots/opal-lock.png)
+![The lobby: four machines from the Opal Lounge to the Infinity Vault](screenshots/lobby.png)
 
 ## Features
 
-- **5 reels, 50 paylines**, eight denominations from 1c to $2 and six bet levels.
-- **Moonlight Free Games**: land 3 Desert Moons for 6 free games (4 for 9, 5 for 12) under a starry sky. Every Wild carries a x2, x3 or x5 multiplier, and multipliers on a line multiply together.
-- **Opal Lock**: land 6 or more glowing opal cash coins to lock them in and win respins. Fill the screen for the **GRAND**.
+- **The outback at midnight**: the Milky Way, twinkling and shooting stars, a faint aurora on the horizon and a moon that rises across the sky; moonlit rocks and gum trees, fireflies and drifting opal sparkles. Every symbol is re-lit for the night on an opal-iridescent tile.
+- **5 reels, 50 paylines**: the Big Red Kangaroo, Emu, Cockatoo, Koala and Gold Nugget, carved opal-and-gold royals, the Outback Sun WILD and the Desert Moon SCATTER.
+- **Moonlight Free Games**: 3 Desert Moons win 6 free games (4 = 9, 5 = 12) as an aurora australis fills the sky. Every Wild carries x2, x3 or x5, and Wilds on a line multiply together.
+- **Opal Lock**: land 6 or more opal cash coins to lock them in and win respins. Fill all 15 positions for the **GRAND**.
 - **Stampede**: at any moment a mob of kangaroos can bound across the reels, leaving Wilds behind.
-- **Four jackpots**: MINI, MINOR, MAJOR and GRAND (play money, local to your computer).
-- **Gamble** your win on a card's colour or suit, or switch the gamble off.
-- Smooth, satisfying reels with slam-stop, turbo, autoplay (with a loss limit), win celebrations from Nice Win to Mega Win, and all-original art, sound and music.
-- Fair by design: every result comes from a securely seeded random number generator and real reel strips, decided the moment you press Spin. Theoretical return: about 96.3%.
-- **Features land often**: Free Games about every 90 spins, Opal Lock about every 80 and the Stampede about every 60.
-- **Always know what you need**: badges beside the reels show the trigger for each mini game (3 Moons, 6 Opals).
-- Reels stop one at a time from left to right, just like a real machine, even when you slam-stop.
-- Full keyboard, mouse and controller support; fullscreen with F.
+- **Four machines**: the Opal Lounge (bets 1K–1M), Sapphire Room (10K–10M), Black Opal VIP (100K–100M) and the star-lit Infinity Vault (1M–10B), each with its own denominations and its own MINI, MINOR, MAJOR and GRAND.
+- **Your bankroll**: start with 100K up to 1B, or ∞ Unlimited. Top up for free whenever you like. Big numbers show as 12.5M, with the full amount on hover.
+- **Gamble any win** on a card's colour or suit, or switch the gamble off.
+- **Fun extras**: 30 achievements, statistics by room with a balance chart, autoplay with a loss limit, turbo and slam stop, and celebrations from Nice Win to Mega Win.
+- **Fair by design**: every result comes from a securely seeded random number generator and real reel strips, decided the moment you press Spin, and never depends on your balance. Theoretical return: about 96.3%.
+- **Comfortable**: fullscreen on anything from a 13" MacBook Air to ultrawide, mouse, keyboard and controller, UI scale, reduce motion and high contrast.
+- **Original everything**: art, sound and music were all made for this game.
 
 ## Requirements
 
-- **Mac:** Apple Silicon (M1 or later), macOS 11 Big Sur or later.
-- **Windows:** Windows 10 or 11, 64-bit, with a graphics card that supports Vulkan or Direct3D 12.
+- **Mac:** Apple Silicon (M1 or newer), macOS 11 Big Sur or later.
+- **Windows:** Windows 10 or 11 (64-bit) with a graphics card that supports Vulkan or DirectX 12.
 
 ## Install
 
 **Mac**
-1. Download **OpalOutback.dmg** and open it.
-2. Drag **Opal Outback** into **Applications**.
-3. The first time, right-click Opal Outback in Applications and choose **Open**, then **Open** again. (The game isn't notarised by Apple, so macOS asks once.)
+1. Open `MidnightOpal.dmg`.
+2. Drag **Midnight Opal** into **Applications**.
+3. The first time, right-click it in Applications and choose **Open**, then click **Open** again.
+   (The app isn't notarized by Apple, so macOS asks you to confirm once.)
 
 **Windows**
-1. Download **OpalOutback-Windows.zip** and unzip it.
-2. Double-click **OpalOutback.exe**.
-3. If SmartScreen says "Windows protected your PC", click **More info** and then **Run anyway**.
+1. Unzip `MidnightOpal-Windows.zip` anywhere.
+2. Run `MidnightOpal.exe`.
+3. If SmartScreen warns you, click **More info** → **Run anyway**.
+
+**Coming from Opal Outback?** Just install Midnight Opal. On its first launch it finds your Opal Outback save, keeps a copy, and brings your balance (at x1,000, so $500.00 becomes 500K), statistics and settings across. You can then delete the old Opal Outback app.
 
 ## Updates
 
-Opal Outback checks this page for new versions at most once a day (you can switch this off, or check any time, in **Settings → Updates**). When an update is out, the game shows what's new and a **Download update** button that fetches the latest version from here. Your balance and stats are kept.
+Midnight Opal checks this page for a new version at most once a day (turn it off in **Settings → Updates**, or press **Check now**). When there's an update, it shows what's new and a **Download update** button, but never in the middle of a spin or a feature. Download, then install it the same way as above; your game and settings are kept.
 
 ## Privacy
 
-Everything stays on your computer. The only thing that goes online is the optional once-a-day version check with GitHub. No accounts, no analytics, no tracking.
+Everything stays on your computer. The only thing that goes online is the optional update check, which asks GitHub for the latest version number. No accounts, analytics or tracking.
 
-## Report a problem
-
-Something not right? [Open an issue](https://github.com/MilkshakeSR/OpalOutback/issues/new) and include your version (shown on the start screen) and your Mac or Windows version.
-
-## Version history
-
-See [Releases](https://github.com/MilkshakeSR/OpalOutback/releases).
+## Play responsibly
 
 If gambling ever stops being fun: [gamblinghelponline.org.au](https://www.gamblinghelponline.org.au)
 
+## Report a problem
+
+[Open an issue](https://github.com/MilkshakeSR/MidnightOpal/issues/new) and include your version (shown on the start screen and in Settings → Updates).
+
+Version history: [Releases](https://github.com/MilkshakeSR/MidnightOpal/releases)
+
 ---
-© 2026 Steven Robertson. All rights reserved.
+
+© 2026 Steven Robertson. All rights reserved. See [LICENSE](LICENSE).
