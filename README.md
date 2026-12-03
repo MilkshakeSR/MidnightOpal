@@ -33,6 +33,8 @@ Or see every version on the [Releases page](https://github.com/MilkshakeSR/Midni
 - **Four machines**: the Opal Lounge (bets 1K–1M), Sapphire Room (10K–10M), Black Opal VIP (100K–100M) and the star-lit Infinity Vault (1M–10B), each with its own denominations and its own MINI, MINOR, MAJOR and GRAND.
 - **Your bankroll**: start with 100K up to 1B, or ∞ Unlimited. Top up for free whenever you like. Big numbers show as 12.5M, with the full amount on hover.
 - **Gamble any win** on a card's colour or suit, or switch the gamble off.
+- **Tutorials**: a guided How to Play on practice chips (your own balance, jackpots and statistics aren't touched) and a tour of the features and jackpots.
+- **Part of the Midnight family**: shared settings, Update Now and optional wellbeing tools (time reminders, reality checks and a session limit) work the same in every Midnight game.
 - **Fun extras**: 30 achievements, statistics by room with a balance chart, autoplay with a loss limit, turbo and slam stop, and celebrations from Nice Win to Mega Win.
 - **Fair by design**: every result comes from a securely seeded random number generator and real reel strips, decided the moment you press Spin, and never depends on your balance. Theoretical return: about 96.3%.
 - **Comfortable**: fullscreen on anything from a 13" MacBook Air to ultrawide, mouse, keyboard and controller, UI scale, reduce motion and high contrast.
@@ -60,11 +62,13 @@ Or see every version on the [Releases page](https://github.com/MilkshakeSR/Midni
 
 ## Updates
 
-Midnight Opal checks this page for a new version at most once a day (turn it off in **Settings → Updates**, or press **Check now**). When there's an update, it shows what's new and a **Download update** button, but never in the middle of a spin or a feature. Download, then install it the same way as above; your game and settings are kept.
+Midnight Opal checks this page for a new version at most once a day (turn it off in **Settings → Updates**, or press **Check Now**). When there's an update, it shows what's new and an **Update Now** button, but never in the middle of a spin or a feature. Update Now downloads the new version, checks its signature, installs it and restarts the game; your game and settings are kept. If anything goes wrong, the previous version is put back.
+
+Updating from 2.0.0: download 2.1.0 once from this page (2.0.0 doesn't have Update Now yet). From 2.1.0 on, updates install themselves.
 
 ## Privacy
 
-Everything stays on your computer. The only thing that goes online is the optional update check, which asks GitHub for the latest version number. No accounts, analytics or tracking.
+Everything stays on your computer. The only thing that goes online is the optional update check, which asks GitHub for the latest version (and, when you choose Update Now, downloads it). No accounts, analytics or tracking.
 
 ## Play responsibly
 
