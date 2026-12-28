@@ -82,4 +82,4 @@ Version history: [Releases](https://github.com/MilkshakeSR/MidnightOpal/releases
 
 ---
 
-© 2026 Steven Robertson. All rights reserved. See [LICENSE](LICENSE).
+© 2026 Milkshake Studio. All rights reserved. See [LICENSE](LICENSE).
